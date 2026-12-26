@@ -1,0 +1,5 @@
+from train import train_model
+
+def test_model_accracy():
+    accuracy=train_model()
+    assert accuracy>=0.80, (f"The accuracy is too low: {accuracy:.2f} ")
